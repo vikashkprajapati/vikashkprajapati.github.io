@@ -1,6 +1,6 @@
 # vikashkprajapati.github.io
 
-Personal portfolio website of Vikash Kumar Prajapati, hosted on GitHub Pages.
+Personal portfolio of Vikash — Senior Java Developer at Technoboost Services (2022–present). Hosted on GitHub Pages.
 
 Live: https://vikashkprajapati.github.io
 
@@ -11,4 +11,4 @@ Live: https://vikashkprajapati.github.io
 ## Files
 - `index.html` – page content
 - `style.css` – styles
-- `script.js` – theme toggle, mobile menu, typing effect, scroll reveal
+- `script.js` – theme toggle, mobile menu, typing effect, scroll reveal, stat counters

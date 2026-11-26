@@ -53,3 +53,17 @@ const observer = new IntersectionObserver(
   { threshold: 0.15 }
 );
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+// Animated stat counters
+const counterObs = new IntersectionObserver(
+  (entries) => entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.count;
+    let n = 0;
+    const step = () => { n++; el.textContent = n; if (n < target) setTimeout(step, 1200 / target); };
+    step();
+    counterObs.unobserve(el);
+  }),
+  { threshold: 0.5 }
+);
+document.querySelectorAll("[data-count]").forEach((el) => counterObs.observe(el));

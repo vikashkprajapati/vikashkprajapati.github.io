@@ -3,24 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vikash Kumar Prajapati | Portfolio</title>
-  <meta name="description" content="Portfolio of Vikash Kumar Prajapati — software developer building web and Java applications." />
+  <title>Vikash | Senior Java Developer</title>
+  <meta name="description" content="Vikash — Senior Java Developer at Technoboost Services. Java, Spring Boot, Microservices, SQL, DBMS, DSA and System Design." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- Navigation -->
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#home" class="logo">VK<span>.</span></a>
+      <a href="#home" class="logo">&lt;Vikash<span>/</span>&gt;</a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
         <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
@@ -33,20 +34,33 @@
     <section id="home" class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Hello, I'm</p>
-          <h1>Vikash Kumar <span class="accent">Prajapati</span></h1>
-          <h2 class="typed" data-words='["Software Developer","Java Developer","Web Developer"]'>Software Developer</h2>
+          <p class="badge"><span class="dot"></span> Senior Java Developer @ Technoboost Services</p>
+          <h1>Hi, I'm <span class="gradient">Vikash</span></h1>
+          <h2 class="typed" data-words='["Senior Java Developer","Backend Engineer","Spring Boot Specialist","System Design Enthusiast"]'>Senior Java Developer</h2>
           <p class="lead">
-            I build clean, responsive websites and practical applications with Java,
-            HTML, CSS and JavaScript. I enjoy turning ideas into working software.
+            I design and build scalable, high-performance backend systems with Java and Spring Boot —
+            backed by strong foundations in data structures, algorithms, databases and system design.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">View My Work</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
           </div>
         </div>
-        <div class="hero-image">
-          <img src="https://avatars.githubusercontent.com/u/99581254?v=4" alt="Vikash Kumar Prajapati" />
+        <div class="hero-code" aria-hidden="true">
+          <div class="code-head"><span></span><span></span><span></span><em>Developer.java</em></div>
+<pre><code><span class="k">public class</span> <span class="t">Developer</span> {
+  <span class="k">String</span> name    = <span class="s">"Vikash"</span>;
+  <span class="k">String</span> role    = <span class="s">"Senior Java Developer"</span>;
+  <span class="k">String</span> company = <span class="s">"Technoboost Services"</span>;
+  <span class="k">int</span>    since   = <span class="n">2022</span>;
+
+  <span class="k">List</span>&lt;<span class="k">String</span>&gt; stack = <span class="t">List</span>.of(
+    <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>, <span class="s">"SQL"</span>,
+    <span class="s">"Microservices"</span>, <span class="s">"System Design"</span>
+  );
+
+  <span class="k">boolean</span> <span class="f">loveToCode</span>() { <span class="k">return true</span>; }
+}</code></pre>
         </div>
       </div>
     </section>
@@ -58,19 +72,25 @@
         <div class="about-grid">
           <div class="about-text reveal">
             <p>
-              I'm a developer who loves learning by building. From designing page layouts
-              to writing desktop and backend applications in Java, I focus on writing code
-              that is simple, readable and useful.
+              I'm <strong>Vikash</strong>, a <strong>Senior Java Developer</strong> at
+              <strong>Technoboost Services</strong>, where I've been building production-grade
+              software since <strong>2022</strong>.
             </p>
             <p>
-              I'm always looking to improve my skills, explore new technologies and
-              collaborate on interesting projects.
+              I specialise in backend engineering — designing RESTful APIs and microservices,
+              modelling efficient relational databases, and writing clean, well-tested code.
+              I care about performance, reliability and maintainability, and I enjoy breaking
+              down complex problems using solid DSA and system-design principles.
+            </p>
+            <p>
+              Beyond writing code, I review designs, mentor teammates and help turn business
+              requirements into robust technical solutions.
             </p>
           </div>
           <div class="stats reveal">
-            <div class="stat"><span class="stat-num">4+</span><span>Public Projects</span></div>
-            <div class="stat"><span class="stat-num">3+</span><span>Languages</span></div>
-            <div class="stat"><span class="stat-num">∞</span><span>Curiosity</span></div>
+            <div class="stat"><span class="stat-num" data-count="4">0</span><span class="stat-plus">+</span><span class="stat-label">Years Experience</span></div>
+            <div class="stat"><span class="stat-num" data-count="20">0</span><span class="stat-plus">+</span><span class="stat-label">Projects Delivered</span></div>
+            <div class="stat"><span class="stat-num" data-count="15">0</span><span class="stat-plus">+</span><span class="stat-label">Technologies</span></div>
           </div>
         </div>
       </div>
@@ -79,20 +99,74 @@
     <!-- Skills -->
     <section id="skills" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title">Skills &amp; Expertise</h2>
         <div class="skills-grid">
-          <div class="skill-card reveal"><div class="skill-icon">☕</div><h3>Java</h3><p>OOP, desktop &amp; backend applications</p></div>
-          <div class="skill-card reveal"><div class="skill-icon">🌐</div><h3>HTML5</h3><p>Semantic, accessible markup</p></div>
-          <div class="skill-card reveal"><div class="skill-icon">🎨</div><h3>CSS3</h3><p>Flexbox, Grid, responsive design</p></div>
-          <div class="skill-card reveal"><div class="skill-icon">⚡</div><h3>JavaScript</h3><p>DOM, interactivity, ES6+</p></div>
-          <div class="skill-card reveal"><div class="skill-icon">🗄️</div><h3>SQL</h3><p>Database design &amp; queries</p></div>
-          <div class="skill-card reveal"><div class="skill-icon">🔧</div><h3>Git &amp; GitHub</h3><p>Version control &amp; collaboration</p></div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">☕</div>
+            <h3>Languages</h3>
+            <ul class="chips"><li>Java 8–21</li><li>SQL</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🌱</div>
+            <h3>Frameworks</h3>
+            <ul class="chips"><li>Spring Boot</li><li>Spring MVC</li><li>Spring Security</li><li>Spring Data JPA</li><li>Hibernate</li><li>JUnit</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🗄️</div>
+            <h3>Databases &amp; DBMS</h3>
+            <ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>Normalization</li><li>Indexing</li><li>Transactions</li><li>Query Optimization</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🧠</div>
+            <h3>DSA</h3>
+            <ul class="chips"><li>Arrays &amp; Strings</li><li>Trees &amp; Graphs</li><li>Dynamic Programming</li><li>Hashing</li><li>Complexity Analysis</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🏗️</div>
+            <h3>System Design</h3>
+            <ul class="chips"><li>Microservices</li><li>REST APIs</li><li>Caching</li><li>Load Balancing</li><li>Scalability</li><li>Design Patterns</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🔧</div>
+            <h3>Tools &amp; DevOps</h3>
+            <ul class="chips"><li>Git</li><li>Maven</li><li>Docker</li><li>Jenkins</li><li>Postman</li><li>IntelliJ IDEA</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Senior Java Developer</h3>
+                  <p class="company">Technoboost Services</p>
+                </div>
+                <span class="date">2022 – Present</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Design and develop scalable backend services and REST APIs using Java and Spring Boot.</li>
+                <li>Build and maintain microservices with a focus on performance, security and reliability.</li>
+                <li>Design relational database schemas and optimize complex SQL queries for faster response times.</li>
+                <li>Apply system-design principles — caching, modular architecture and design patterns — to production systems.</li>
+                <li>Conduct code reviews, write unit/integration tests and mentor junior developers.</li>
+                <li>Collaborate with cross-functional teams to translate business requirements into technical solutions.</li>
+              </ul>
+              <ul class="chips"><li>Java</li><li>Spring Boot</li><li>Microservices</li><li>MySQL</li><li>REST</li><li>Git</li></ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="section">
+    <section id="projects" class="section section-alt">
       <div class="container">
         <h2 class="section-title">Projects</h2>
         <div class="projects-grid">
@@ -100,8 +174,8 @@
             <div class="project-top">📚</div>
             <div class="project-body">
               <h3>College Administration App</h3>
-              <p>A Java application to manage college records such as students, courses and staff with a simple, organized interface.</p>
-              <ul class="tags"><li>Java</li><li>OOP</li></ul>
+              <p>A Java application to manage college records — students, courses and staff — built with clean OOP design and a relational data model.</p>
+              <ul class="chips"><li>Java</li><li>OOP</li><li>SQL</li></ul>
               <a href="https://github.com/vikashkprajapati/collage-administration-app" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
             </div>
           </article>
@@ -110,7 +184,7 @@
             <div class="project-body">
               <h3>Layout Project</h3>
               <p>A responsive web page layout built with HTML and CSS, focused on clean structure and modern design practices.</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+              <ul class="chips"><li>HTML</li><li>CSS</li></ul>
               <a href="https://github.com/vikashkprajapati/layout-project" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
             </div>
           </article>
@@ -118,8 +192,8 @@
             <div class="project-top">💼</div>
             <div class="project-body">
               <h3>Portfolio Website</h3>
-              <p>This website — a fast, responsive personal portfolio with dark mode, hosted on GitHub Pages.</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <p>This site — a fast, responsive personal portfolio with dark mode and animations, hosted on GitHub Pages.</p>
+              <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
               <a href="https://github.com/vikashkprajapati/vikashkprajapati.github.io" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
             </div>
           </article>
@@ -128,17 +202,18 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container contact">
-        <h2 class="section-title">Get In Touch</h2>
+        <h2 class="section-title">Let's Work Together</h2>
         <p class="lead center">
-          Have a project in mind or just want to say hi? Feel free to reach out —
-          I'll get back to you as soon as I can.
+          Looking for a Java backend engineer, or have an interesting problem to solve?
+          I'd love to hear from you.
         </p>
         <div class="contact-links">
           <a href="https://github.com/vikashkprajapati" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
-          <!-- TODO: replace with your real email / LinkedIn -->
+          <!-- TODO: replace with your real email and LinkedIn URL -->
           <a href="mailto:your-email@example.com" class="btn btn-outline">Email Me</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -146,7 +221,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>© <span id="year"></span> Vikash Kumar Prajapati. Built with HTML, CSS &amp; JavaScript.</p>
+      <p>© <span id="year"></span> Vikash · Senior Java Developer · Built with HTML, CSS &amp; JavaScript</p>
     </div>
   </footer>
 
