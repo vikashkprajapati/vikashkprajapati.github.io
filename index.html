@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="loader" aria-hidden="true"><div class="loader-mark">V</div><div class="loader-bar"><span></span></div></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
   <div class="progress" aria-hidden="true"></div>
   <div class="bg" aria-hidden="true">
     <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
@@ -29,6 +31,7 @@
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#architecture">Architecture</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#contact" class="nav-cta">Let's Talk</a>
@@ -43,6 +46,7 @@
   <main>
     <!-- Hero -->
     <section id="home" class="hero">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
       <div class="container hero-inner">
         <div class="hero-text">
           <p class="badge"><span class="dot"></span> Senior Java Developer · Technoboost Services</p>
@@ -185,11 +189,57 @@
       </div>
     </section>
 
+    <!-- Architecture -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">03</span>
+          <h2>How I Build</h2>
+        </div>
+        <p class="section-sub reveal">A typical system I design: stateless Spring Boot services behind a gateway, with caching and async messaging for scale.</p>
+        <div class="arch card reveal">
+          <div class="arch-scroll">
+            <svg class="arch-svg" viewBox="0 0 1000 380" role="img" aria-label="Architecture: Client to API Gateway to Auth, Order and User services, backed by Redis cache, MySQL database and a message queue">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-2)"/></linearGradient>
+              </defs>
+              <g class="links">
+                <path d="M150 190 H280"/>
+                <path d="M420 190 C 470 190, 470 80, 530 80"/>
+                <path d="M420 190 H530"/>
+                <path d="M420 190 C 470 190, 470 300, 530 300"/>
+                <path d="M670 80 C 730 80, 730 70, 790 70"/>
+                <path d="M670 190 C 730 190, 730 70, 790 70"/>
+                <path d="M670 190 H790"/>
+                <path d="M670 300 C 730 300, 730 190, 790 190"/>
+                <path d="M670 190 C 730 190, 730 310, 790 310"/>
+                <path d="M670 300 C 730 300, 730 310, 790 310"/>
+              </g>
+              <g class="node"><rect x="20" y="155" width="130" height="70" rx="14"/><text x="85" y="186">💻 Client</text><text class="sub" x="85" y="206">Web / Mobile</text></g>
+              <g class="node hl"><rect x="280" y="150" width="140" height="80" rx="14"/><text x="350" y="185">API Gateway</text><text class="sub" x="350" y="206">Auth · Routing · Rate limit</text></g>
+              <g class="node"><rect x="530" y="45" width="140" height="70" rx="14"/><text x="600" y="76">🔐 Auth Service</text><text class="sub" x="600" y="96">Spring Security · JWT</text></g>
+              <g class="node"><rect x="530" y="155" width="140" height="70" rx="14"/><text x="600" y="186">📦 Order Service</text><text class="sub" x="600" y="206">Spring Boot · REST</text></g>
+              <g class="node"><rect x="530" y="265" width="140" height="70" rx="14"/><text x="600" y="296">👤 User Service</text><text class="sub" x="600" y="316">Spring Data JPA</text></g>
+              <g class="node store"><rect x="790" y="35" width="180" height="70" rx="14"/><text x="880" y="66">⚡ Redis Cache</text><text class="sub" x="880" y="86">Low-latency reads</text></g>
+              <g class="node store"><rect x="790" y="155" width="180" height="70" rx="14"/><text x="880" y="186">🗄️ MySQL</text><text class="sub" x="880" y="206">Indexed · ACID</text></g>
+              <g class="node store"><rect x="790" y="275" width="180" height="70" rx="14"/><text x="880" y="306">📨 Message Queue</text><text class="sub" x="880" y="326">Async events</text></g>
+            </svg>
+          </div>
+        </div>
+        <div class="principles">
+          <div class="principle card reveal"><span>⚙️</span><h3>Scalable</h3><p>Stateless services, horizontal scaling and smart caching.</p></div>
+          <div class="principle card reveal"><span>🛡️</span><h3>Secure</h3><p>Token-based auth, validation and least-privilege access.</p></div>
+          <div class="principle card reveal"><span>⚡</span><h3>Fast</h3><p>Tuned SQL, proper indexing and efficient algorithms.</p></div>
+          <div class="principle card reveal"><span>✅</span><h3>Reliable</h3><p>Tested code, clean architecture and graceful failure.</p></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Experience -->
     <section id="experience" class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-num">03</span>
+          <span class="section-num">04</span>
           <h2>Experience</h2>
         </div>
         <div class="timeline">
@@ -223,7 +273,7 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-num">04</span>
+          <span class="section-num">05</span>
           <h2>Featured Projects</h2>
         </div>
         <div class="projects-grid">
@@ -249,7 +299,7 @@
             <div class="project-top p3"><span>💼</span></div>
             <div class="project-body">
               <h3>Portfolio Website</h3>
-              <p>This site — a fast, responsive personal portfolio with dark mode and smooth animations, hosted on GitHub Pages.</p>
+              <p>This site — a fast, responsive personal portfolio with an interactive particle hero, animated architecture diagram and dark/light themes, hosted on GitHub Pages.</p>
               <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
               <a href="https://github.com/vikashkprajapati/vikashkprajapati.github.io" target="_blank" rel="noopener" class="project-link">View Code <span>↗</span></a>
             </div>
@@ -262,7 +312,7 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="cta reveal">
-          <span class="section-num">05</span>
+          <span class="section-num">06</span>
           <h2>Let's build something <span class="gradient">great</span> together.</h2>
           <p class="lead center">
             Looking for a Java backend engineer, or have an interesting problem to solve?
